@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Eduardo Jr Labrador | Portfolio</title>
+
+  <!-- Kani uard kay mga timan-anan para dali mo ra ma locate/ogmodify ang kada section -->
+
+  <!-- Favicons (Desktop, Android & iOS) -->
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="pogi.jpg">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Style -->
+  <link rel="stylesheet" href="style.css"/>
+
+  <!-- AOS Animate On Scroll -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header" id="header">
+  <div class="logo">Eduard</div>
+  <nav class="nav" id="nav">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#hobbies">Hobby</a>
+    <a href="#social">Social Media</a>
+  </nav>
+</header>
+
+<!-- MOBILE HAMBURGER -->
+<div class="fixed-hamburger" id="hamburger" onclick="toggleMenu()">
+  <span></span>
+  <span></span>
+  <span></span>
+</div>
+
+<!-- HOME / HERO -->
+<section id="home" class="hero" data-aos="fade-up">
+  <div class="hero-content">
+    <h1>Eduardo Jr<br><span class="accent">A. Labrador</span></h1>
+    <p class="hero-sub">Website Portfolio</p>
+    <span class="badge">BSIT • SNSU</span>
+    <div class="hero-buttons">
+      <a href="#about" class="btn primary">About Me</a>
+      <a href="#social" class="btn secondary">Social Media</a>
+    </div>
+  </div>
+  <div class="hero-image">
+    <img src="pogi.jpg" alt="Profile Photo" class="avatar-ring">
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section glass" data-aos="fade-up">
+  <h2>About Me</h2>
+  <p class="about-text">
+    I am a first-year BSIT student at Surigao del Norte State University
+    (SNSU). I always do my best to improve my skills and achieve my goal in the future
+  </p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section glass" data-aos="fade-up">
+  <h2>Skills</h2>
+  <div class="skills-grid">
+    <div class="skill-card" data-aos="fade-up">
+      <h3>Web & Tech</h3>
+      <ul>
+        <li>HTML & CSS</li>
+        <li>Basic JavaScript</li>
+        <li>Computer Troubleshooting</li>
+      </ul>
+    </div>
+
+    <div class="skill-card" data-aos="fade-up" data-aos-delay="100">
+      <h3>Tools & Software</h3>
+      <ul>
+        <li>Visual Studio Code</li>
+        <li>Microsoft Office</li>
+        <li>Design & Editing Tools</li>
+      </ul>
+    </div>
+
+    <div class="skill-card" data-aos="fade-up" data-aos-delay="200">
+      <h3>Soft Skills</h3>
+      <ul>
+        <li>Problem-Solving</li>
+        <li>Teamwork & Communication</li>
+        <li>Adaptability</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- HOBBY (IMAGES + VIDEOS) -->
+<section id="hobbies" class="section glass" data-aos="fade-up">
+  <h2>Hobbies & Interests</h2>
+  <div class="hobbies-grid">
+
+    <!-- Hobby 1: Image -->
+    <div class="hobby-card" data-aos="fade-up">
+      <img class="hobby-img" src="singing.jpg" alt="Singing">
+      <h3>Playing the guitar 
+      </h3>
+      <p>
+       Playing the guitar is one of my favorite hobbies. I enjoy learning new songs
+          and practicing in my free time. It helps me relax and makes me happy.
+      </p>
+    </div>
+
+    <!-- Hobby 2: Video with Mute/Unmute -->
+    <div class="hobby-card" data-aos="fade-up" data-aos-delay="100">
+      <div class="video-wrapper">
+        <video class="hobby-video" autoplay muted loop playsinline>
+          <source src="dancing.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+        <button class="mute-btn" type="button">🔇</button>
+      </div>
+      <h3>Dancing</h3>
+      <p>
+        I like dancing with my friends because it is enjoyable and helps us work as a team. 
+        It also gives me confidence and allows me to express myself while having fun.
+      </p>
+    </div>
+
+    <!-- Hobby 3: Image -->
+    <div class="hobby-card" data-aos="fade-up" data-aos-delay="200">
+      <img class="hobby-img" src="ako paba.jpg" alt="Online games ">
+      <h3>Online games </h3>
+      <p>
+        I like playing online games because they are fun and exciting. 
+        It helps me relax and improve my thinking and decision-making skills.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- SOCIAL MEDIA (i erase rakan ang iban Div uard if ganahan kaw -->
+<section id="social" class="section glass" data-aos="fade-up">
+  <h2>Social Media</h2>
+  <p class="social-sub">Let's connect! Feel free to follow or message me on these platforms.</p>
+  <div class="social-grid">
+    <a class="social-card" href="https://www.facebook.com/share/1G7KxtwMTr/" target="_blank">
+      <strong>Facebook</strong>
+      <span>Eduardo Anid Labrador</span>
+    </a>
+    <a class="social-card" href="https://www.instagram.com/mongskieyy?hvrq=b3Y4dzc0Zjg2cHc0" target="_blank">
+      <strong>Instagram</strong>
+      <span>Eduard</span>
+    </a>
+    <a class="social-card" href="tiktok.com/@i.hate.everyone781" target="_blank">
+      <strong>TikTok</strong>
+      <span>@i.hate.everyone781</span>
+    </a>
+  </div>
+</section>
+
+<footer>
+  © 2026 Eduardo A. =Labrador
+</footer>
+
+<!-- Scripts -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 700,
+    once: false,
+    mirror: true,
+    easing: 'ease-in-out'
+  });
+
+  function toggleMenu() {
+    document.getElementById("nav").classList.toggle("active");
+    document.getElementById("hamburger").classList.toggle("active");
+  }
+
+  document.querySelectorAll("#nav a").forEach(link => {
+    link.addEventListener("click", () => {
+      document.getElementById("nav").classList.remove("active");
+      document.getElementById("hamburger").classList.remove("active");
+    });
+  });
+
+  // Mute/Unmute toggle for ALL hobby videos
+  document.querySelectorAll(".video-wrapper").forEach(wrapper => {
+    const video = wrapper.querySelector("video");
+    const btn = wrapper.querySelector(".mute-btn");
+    if (video && btn) {
+      btn.addEventListener("click", () => {
+        video.muted = !video.muted;
+        btn.textContent = video.muted ? "🔇" : "🔊";
+      });
+    }
+  });
+</script>
+</body>
+</html>
